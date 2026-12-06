@@ -1,0 +1,138 @@
+{
+  "actual_segment": "conveyor-night-U3",
+  "witness_gate_times_ms": [
+    24710,
+    25110
+  ],
+  "conveyor_speed_mm_s": [
+    1190,
+    1240
+  ],
+  "light_socket_separation_mm": [
+    108,
+    119
+  ],
+  "actual_hopper_slot_before": "B12",
+  "new_sort_insert_adopted_at_ms": [
+    24720,
+    24725
+  ],
+  "old_sieve_boot_still_seen_at": 25095,
+  "sample_scan_ranges": [
+    {
+      "device": "light-A",
+      "boot": 20,
+      "times_ms": [
+        24784,
+        24990
+      ],
+      "mount_at": 24722,
+      "known_lane_mm": [
+        0,
+        193
+      ],
+      "scaled_colour_index": [
+        75,
+        78
+      ],
+      "fine_foreign_kg": [
+        0.08,
+        0.15
+      ]
+    },
+    {
+      "device": "light-B",
+      "boot": 8,
+      "times_ms": [
+        24880,
+        25078
+      ],
+      "mount_at": 24723,
+      "known_lane_mm": [
+        14,
+        199
+      ],
+      "scaled_colour_index": [
+        74,
+        80
+      ],
+      "fine_foreign_kg": [
+        0.09,
+        0.12
+      ]
+    },
+    {
+      "device": "light-A",
+      "boot": 19,
+      "times_ms": [
+        24957,
+        25012
+      ],
+      "previous_sieve": true,
+      "scaled_colour_index": [
+        70,
+        74
+      ],
+      "fine_foreign_kg": [
+        0.05,
+        0.07
+      ]
+    }
+  ],
+  "different_receiver_contract": {
+    "main": {
+      "foreign_pct_max": 4.7,
+      "humidity_pct_max": 0.59,
+      "uses_same_scope_at_noon": true
+    },
+    "lab": {
+      "foreign_pct_max": 3.5,
+      "humidity_pct_max": 0.53,
+      "max_slot_count": 2
+    }
+  },
+  "physical_uses": [
+    {
+      "time_ms": 24990,
+      "side": "main",
+      "slot": "B12",
+      "stage": "taken",
+      "source": "carry-trial-38",
+      "actual_kg": [
+        6.1,
+        6.33
+      ]
+    },
+    {
+      "time_ms": 25218,
+      "side": "trial",
+      "slot": "lab-C9",
+      "stage": "physically-arrived",
+      "source": "belt-U3-clean",
+      "actual_kg": [
+        4.25,
+        4.39
+      ]
+    },
+    {
+      "time_ms": 25260,
+      "side": "trial",
+      "slot": "lab-C9",
+      "stage": "taken",
+      "source": "belt-U3-clean",
+      "actual_kg": [
+        3.79,
+        3.89
+      ]
+    }
+  ],
+  "subsequent_material": {
+    "new_lot": "belt-rest-O14",
+    "requests_kg": 2.7,
+    "capacity_if_return_slot_empty_kg": [
+      2.8,
+      3.4
+    ],
+    "existing_other_path_does_not_run_through_trial": true
+  }
+}

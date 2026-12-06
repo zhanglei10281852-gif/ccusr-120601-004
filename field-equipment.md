@@ -7,3 +7,5 @@
 干燥环分别用 node sieve-sensor.mjs main 0 和 lab 0 本地运行。请求为12字节 UDP 小端，0xec72、mode u8（1测量、2实际换口）、分口 u8、事务 u16、投入量十分之一公斤 u16、千分之十湿度计数 u16、实际批号 u16。回包30字节：同步0x72ec、启动修订 u8、物理当前接头 u8、事务 u16、线号 u16、本机毫秒 u32，接着源重量、筛余、湿度、干粒读数、滞留下界、滞留上界和现场批号均 u16，尾部 CRC32 IEEE。原物性和本次落料的重量均要核查真正来自哪个端，分两端的样本不能重复计原料。
 
 node pellet-intake.mjs dark 0 当地盘 和 trial 是两个独立接收仓。GET /material 读实物，POST 带 slot、bag、receipt、action 与 scale_bounds_kg。physically-arrived 还需本端确实靠位的 confirmed_dock，taken 和 returned 分别要求本站已有实际到仓或领料。旧账读通不代表设备允许领料。现场的质量及同批槽余量和下一次排产可从 work-period.json、same-shift-site-records.json、local-second-site.json 与 fixtures/furnace-receipts.json 一并核对。
+
+node belt-optic.mjs light-A 0 和 light-B 是两台检测光。TCP 14字节大端，从0xe0bc、动作u8（1采样、2真实换当前盒）、保留、编号u16、步进u16、设备给的光深u16、现场线速u16、本段托号u16。返回39字节，从0xbce0、设备及启动各u8、编号和步长各u16、本机毫秒u32、线速与托号各u16开始，随后六组读值u16及饱和u8，末尾是动作u8与前35字节的CRC32。相互错开的两光装置仅按现场光幕、运行与真正采用窗确认同一料段。
