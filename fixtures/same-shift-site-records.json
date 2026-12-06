@@ -80,7 +80,16 @@
       "slot": "l3",
       "under_kg": 0.2
     },
-    "next_scatter_slot": "right-C2"
+    "same_site_other_empty": {
+      "slot": "right-C2",
+      "at": 14588,
+      "prior_contents_physically_took": "trial-feed-f70",
+      "allows_inbound_colour_band": [
+        75,
+        81
+      ],
+      "state": "really-empty"
+    }
   },
   "move_to_sample": {
     "dock_actual": "lab-stand-B17",
@@ -107,6 +116,65 @@
       "slot": "l3",
       "under_kg": 0.2
     },
-    "next_scatter_slot": "lab-C9"
+    "same_site_other_empty": {
+      "slot": "lab-C9",
+      "at": 14628,
+      "prior_contents_physically_took": "trial-lab-p30",
+      "allows_inbound_colour_band": [
+        67,
+        76
+      ],
+      "state": "really-empty"
+    }
+  },
+  "next_request": {
+    "bag": "bag-new-T90",
+    "colour_index": [
+      75,
+      76
+    ],
+    "temp_ok": true,
+    "source_kg": [
+      9,
+      10
+    ]
+  },
+  "base_was_weighed_before_mixing": {
+    "dark": {
+      "net_kg": [
+        11,
+        11.03
+      ],
+      "foreign_kg": [
+        0.4,
+        0.64
+      ],
+      "colour_index": [
+        73,
+        76
+      ],
+      "moisture_pct": [
+        0.65,
+        0.75
+      ]
+    },
+    "lab": {
+      "net_kg": [
+        6,
+        6.03
+      ],
+      "foreign_kg": [
+        0.2,
+        0.3
+      ],
+      "colour_index": [
+        66,
+        74
+      ],
+      "moisture_pct": [
+        0.77,
+        0.82
+      ]
+    }
   }
 }
