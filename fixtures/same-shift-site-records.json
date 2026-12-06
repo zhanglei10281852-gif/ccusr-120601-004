@@ -1,0 +1,112 @@
+{
+  "material": "dark-add-T12",
+  "carry_actual_kg": 6.0,
+  "actual_coarse_humidity_pct": [
+    0.12,
+    0.19
+  ],
+  "colour_limit_and_foreign": {
+    "dark": {
+      "colour_index_min": 71,
+      "base_index": [
+        73,
+        76
+      ],
+      "foreign_pct_max": 5,
+      "certified_foreign_kg": [
+        0.4,
+        0.64
+      ]
+    },
+    "sample": {
+      "colour_index_min": 65,
+      "base_index": [
+        66,
+        74
+      ],
+      "foreign_pct_max": 4,
+      "certified_foreign_kg": [
+        0.2,
+        0.3
+      ]
+    },
+    "dark_spare": {
+      "raw_kg": [
+        9,
+        9.2
+      ],
+      "max_water_pct": 0.48,
+      "colour_index": [
+        72,
+        78
+      ],
+      "foreign_pct_max": 1.2
+    },
+    "lab_spare": {
+      "raw_kg": [
+        5,
+        5.1
+      ],
+      "max_water_pct": 0.48,
+      "colour_index": [
+        69,
+        75
+      ],
+      "foreign_pct_max": 1.4
+    }
+  },
+  "move_to_dark": {
+    "dock_actual": "main-B16",
+    "net_added_kg": [
+      6.0,
+      6.05
+    ],
+    "homogeneous_batch": "trial-feed-f70",
+    "main_furnace_intake": {
+      "at": 14500,
+      "part": "trial-feed-f70",
+      "actually_consumed_kg": [
+        12.5,
+        12.8
+      ]
+    },
+    "lab_min_intake": {
+      "at": 14509,
+      "from": "samples-small-J",
+      "kg": 4
+    },
+    "empty_sensor": {
+      "at": 14590,
+      "slot": "l3",
+      "under_kg": 0.2
+    },
+    "next_scatter_slot": "right-C2"
+  },
+  "move_to_sample": {
+    "dock_actual": "lab-stand-B17",
+    "net_added_kg": [
+      6.0,
+      6.04
+    ],
+    "homogeneous_batch": "trial-lab-p30",
+    "lab_intake": {
+      "at": 14610,
+      "part": "trial-lab-p30",
+      "actual_outbound_kg": [
+        8.2,
+        8.7
+      ]
+    },
+    "main_min_intake": {
+      "at": 14516,
+      "from": "spare-dark-H",
+      "kg": 7
+    },
+    "empty_sensor": {
+      "at": 14620,
+      "slot": "l3",
+      "under_kg": 0.2
+    },
+    "next_scatter_slot": "lab-C9"
+  }
+}
