@@ -5,3 +5,5 @@
 物理出料用 POST /actual-release，字段 deka 是十分之一公斤整数，container 为当次周转箱，travel 为 single-drop 或 wash-slag，仍带当时 boot。机台会将从原料斗减出的量和不同口真正落下的区间分别报，洗槽可能有独立残留。出口只反映当地物理来件，是否可混配、批号如何继续办理、受理谁的仓口由排产重新完成。local-second-site.json 的残留与湿基体积按自身真实取到的路径计算。
 
 干燥环分别用 node sieve-sensor.mjs main 0 和 lab 0 本地运行。请求为12字节 UDP 小端，0xec72、mode u8（1测量、2实际换口）、分口 u8、事务 u16、投入量十分之一公斤 u16、千分之十湿度计数 u16、实际批号 u16。回包30字节：同步0x72ec、启动修订 u8、物理当前接头 u8、事务 u16、线号 u16、本机毫秒 u32，接着源重量、筛余、湿度、干粒读数、滞留下界、滞留上界和现场批号均 u16，尾部 CRC32 IEEE。原物性和本次落料的重量均要核查真正来自哪个端，分两端的样本不能重复计原料。
+
+node pellet-intake.mjs dark 0 当地盘 和 trial 是两个独立接收仓。GET /material 读实物，POST 带 slot、bag、receipt、action 与 scale_bounds_kg。physically-arrived 还需本端确实靠位的 confirmed_dock，taken 和 returned 分别要求本站已有实际到仓或领料。旧账读通不代表设备允许领料。现场的质量及同批槽余量和下一次排产可从 work-period.json、same-shift-site-records.json、local-second-site.json 与 fixtures/furnace-receipts.json 一并核对。
