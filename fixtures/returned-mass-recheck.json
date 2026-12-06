@@ -1,0 +1,85 @@
+{
+  "parent": "belt-rest-O14",
+  "real_held_source": "carry-trial-38",
+  "independently_used_sample": {
+    "paper_quote": "trace-170",
+    "site": "main",
+    "net_kg": [
+      0.35,
+      0.42
+    ],
+    "physical_at": 25300,
+    "not_available_for_trial": true
+  },
+  "remaining_actual_metrology": {
+    "source_before": {
+      "scope": "B12",
+      "weight_kg": [
+        7.8,
+        8.0
+      ],
+      "humidity_pct": [
+        0.48,
+        0.56
+      ],
+      "foreign_kg": [
+        0.13,
+        0.18
+      ]
+    },
+    "separated_dry_end": {
+      "scope": "lab-dry",
+      "weight_kg": [
+        3.9,
+        4.2
+      ],
+      "humidity_pct": [
+        0.32,
+        0.44
+      ],
+      "foreign_kg": [
+        0.04,
+        0.08
+      ],
+      "physical_applied_at": 25350
+    },
+    "witness_transport": {
+      "source": "lab-dry",
+      "warehouse_actual_at": 25411,
+      "lot": "late-bag-N88",
+      "archive_ref": 181
+    }
+  },
+  "new_actual_work": [
+    {
+      "at": 25420,
+      "op": "physical arrival",
+      "authority": "trial",
+      "slot": "lab-C9",
+      "incoming": "late-bag-N88",
+      "available_kg": [
+        3.9,
+        4.2
+      ]
+    },
+    {
+      "at": 25425,
+      "op": "actual consumed",
+      "authority": "trial",
+      "slot": "lab-C9",
+      "incoming": "late-bag-N88",
+      "used_kg": [
+        2.7,
+        2.8
+      ],
+      "old_main_sample_still_held_elsewhere": true
+    }
+  ],
+  "reuse_ticket_after": {
+    "new_batch": "carry-N88-2",
+    "min_dry_mass_kg": 0.9,
+    "requested_by": "lab",
+    "physical_slot_at": 25431,
+    "same_old_account_not_changed": "main-170"
+  }
+}
