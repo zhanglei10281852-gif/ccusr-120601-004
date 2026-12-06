@@ -24,7 +24,10 @@
       0.15
     ],
     "site_witness": "common-screen-cassette-9",
-    "public_mode": "only_one_receiving_hopper_can_physically_dock"
+    "public_mode": "only_one_receiving_hopper_can_physically_dock",
+    "material": "dark-add-T12",
+    "physical_lot_seal": "T12-4418",
+    "foreign_kg_applies_to": "full lot before pouring into either branch"
   },
   "dark": {
     "held_kg": 11,

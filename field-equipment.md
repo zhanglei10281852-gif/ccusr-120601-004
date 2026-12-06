@@ -11,3 +11,5 @@ node pellet-intake.mjs dark 0 当地盘 和 trial 是两个独立接收仓。GET
 node belt-optic.mjs light-A 0 和 light-B 是两台检测光。TCP 14字节大端，从0xe0bc、动作u8（1采样、2真实换当前盒）、保留、编号u16、步进u16、设备给的光深u16、现场线速u16、本段托号u16。返回39字节，从0xbce0、设备及启动各u8、编号和步长各u16、本机毫秒u32、线速与托号各u16开始，随后六组读值u16及饱和u8，末尾是动作u8与前35字节的CRC32。相互错开的两光装置仅按现场光幕、运行与真正采用窗确认同一料段。
 
 旧回用台 node legacy-recycle.mjs fixtures/recovered-feed.bin 2 可独立读对应物料。28字节小端头0x71c2、站与版本各u8、批案u32、净量十分之一公斤、含水与外物 ppm 各两个u16，已用量原回单号u32，CRC32 IEEE。此台按本站实际收到的回用凭据读物料属性，未收到的筛重和干料来源不会因另一地点已有报告自动加入。新一次投料由工艺端核实剩余并实际过秤。
+
+fixtures/recovery-sample-N88.bin 是试线用自己的旧回用台实际读取的新来样；不可在主线按站4的读取凭据扣用。现场实际领料走 /material，炉前实际落料需要独立过炉回读。fixtures/returned-mass-recheck.json 的第二次余量来自炉边现场秤；仓口过去的留存不能覆盖炉边实用。

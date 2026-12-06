@@ -206,5 +206,16 @@
         0.82
       ]
     }
+  },
+  "additive_metrology": {
+    "material": "dark-add-T12",
+    "physical_lot_seal": "T12-4418",
+    "foreign_kg": [
+      0.04,
+      0.15
+    ],
+    "measured_by": "common-screen-cassette-9",
+    "at": 14338,
+    "applies_before_either_move": true
   }
 }

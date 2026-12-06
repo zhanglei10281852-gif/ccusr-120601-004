@@ -80,6 +80,82 @@
     "min_dry_mass_kg": 0.9,
     "requested_by": "lab",
     "physical_slot_at": 25431,
-    "same_old_account_not_changed": "main-170"
+    "same_old_account_not_changed": "main-170",
+    "lot": "late-bag-N88",
+    "legacy_batch": 8188,
+    "legacy_trial_station": 4,
+    "legacy_receipt": 188,
+    "independently_held_scope": "whole bag remainder after trial batch",
+    "expected_raw_weigh_location": "Q4 feeder downstream of lab-C9"
+  },
+  "reuse_actual_after": {
+    "recovered_feed_next_fixture": "recovery-sample-N88.bin",
+    "stations": {
+      "4": "trial secondary feeder",
+      "2": "main original return line"
+    },
+    "chain": [
+      {
+        "at": 25439,
+        "device": "trial",
+        "op": "old terminal verified own receipt",
+        "case": 8188,
+        "receipt": 188
+      },
+      {
+        "at": 25442,
+        "device": "trial",
+        "op": "actual weighed into feed",
+        "physical_path": "Q4",
+        "lot": "late-bag-N88",
+        "receipt": "charge-N88-8",
+        "wet_mass_kg": [
+          0.914,
+          0.941
+        ],
+        "humidity_pct": [
+          0.32,
+          0.44
+        ]
+      },
+      {
+        "at": 25443,
+        "device": "main",
+        "op": "old yard reset",
+        "new_device_boot": 13,
+        "own_prior_receipt_still_locked": 170
+      },
+      {
+        "at": 25445,
+        "device": "main",
+        "op": "independent request",
+        "same_lot": "late-bag-N88",
+        "needs_guaranteed_dry_kg": 0.5,
+        "raw_quote": "trial warehouse count before Q4 delivery"
+      },
+      {
+        "at": 25457,
+        "device": "trial",
+        "op": "feeder physically read independently counted remainder",
+        "same_lot": "late-bag-N88",
+        "wet_kg": [
+          0.17,
+          0.26
+        ],
+        "minimum_new_trial_dry_kg": 0.15,
+        "reconciled_mass_receipt": "remainder-N88-S14"
+      },
+      {
+        "at": 25470,
+        "device": "trial",
+        "op": "actual next small mix",
+        "physical_path": "Q4",
+        "charge_wet_kg": [
+          0.154,
+          0.16
+        ],
+        "receipt": "charge-N88-S15"
+      }
+    ]
   }
 }
