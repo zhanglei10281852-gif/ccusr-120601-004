@@ -1,0 +1,33 @@
+{
+  "bond-store": {
+    "path": "/weigh",
+    "identities": [
+      "bag",
+      "bin"
+    ],
+    "quantities": [
+      "gross_kg",
+      "tare_kg"
+    ],
+    "route": [
+      "plate",
+      "floor-3"
+    ],
+    "interval": []
+  },
+  "furnace": {
+    "path": "/furnace-feed",
+    "identities": [
+      "batch",
+      "bin"
+    ],
+    "quantities": [
+      "used_kg"
+    ],
+    "route": [
+      "mouth",
+      "furnace-1"
+    ],
+    "interval": []
+  }
+}

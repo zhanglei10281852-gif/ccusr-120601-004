@@ -1,0 +1,5 @@
+{"at": 15590, "event": "read-in-motion", "scanner": "p901", "gate": "old-left", "report": "bag-A7"}
+{"at": 15610, "event": "photocell", "in": true, "actual_container": "bag-N1", "reader": "swing-right", "destination": "B16"}
+{"at": 15619, "event": "physical-gate", "routed": "B16", "stopped": true, "gate_boot": 8}
+{"at": 15644, "event": "furnace-consumed", "bin": "B16", "batch": "raw-HD-9", "count_kg": [8.5, 9.0], "ledger_seq": 65}
+{"at": 15658, "event": "reported-retare", "bin": "old-volume-1", "tare_kg": [29.7, 30.3], "observed_at": 15520}

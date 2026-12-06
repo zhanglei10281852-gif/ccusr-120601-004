@@ -1,0 +1,34 @@
+{
+  "floor-scale": {
+    "boot": 4,
+    "revision": 28,
+    "trace": "scale.bin",
+    "controls": {
+      "tare": [
+        195,
+        201,
+        310,
+        320
+      ]
+    },
+    "initial": 195,
+    "failsafe": 195,
+    "first": "adopt-before-drop"
+  },
+  "sort-diverter": {
+    "boot": 5,
+    "revision": 29,
+    "trace": "scale.bin",
+    "controls": {
+      "port": [
+        "left",
+        "buffer",
+        "B16",
+        "B17"
+      ]
+    },
+    "initial": "buffer",
+    "failsafe": "buffer",
+    "first": "boot-before-adoption"
+  }
+}

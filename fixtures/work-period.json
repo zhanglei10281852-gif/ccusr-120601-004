@@ -1,0 +1,77 @@
+{
+  "room": "bay-R",
+  "moving_hopper": {
+    "actual_capacity_kg": 24.0,
+    "direction_feedback": "encoder-11",
+    "mix_unseparable": true
+  },
+  "dry_additive": {
+    "near_by": "l3",
+    "quantity_kg": [
+      6.0,
+      6.2
+    ],
+    "colour_index": [
+      76,
+      78
+    ],
+    "moisture_pct": [
+      0.12,
+      0.19
+    ],
+    "public_mode": "only_one_receiving_hopper_can_physically_dock"
+  },
+  "dark": {
+    "held_kg": 11,
+    "unknown_content_kg": [
+      0.4,
+      0.8
+    ],
+    "base_moisture_pct": [
+      0.65,
+      0.75
+    ],
+    "dry_add_need_kg": 6,
+    "full_requires_max_pct": 0.58,
+    "unchanged_min_kg": 7,
+    "non_mixed_min_stock_kg": 9,
+    "furnace_rule": "dark"
+  },
+  "sample": {
+    "held_kg": 6,
+    "unknown_content_kg": [
+      0.2,
+      0.3
+    ],
+    "base_moisture_pct": [
+      0.77,
+      0.82
+    ],
+    "dry_add_need_kg": 6,
+    "full_requires_max_pct": 0.55,
+    "unchanged_min_kg": 4,
+    "non_mixed_min_stock_kg": 5,
+    "furnace_rule": "trial"
+  },
+  "independent_minimum_bins": [
+    "spare-dark-H",
+    "samples-small-J"
+  ],
+  "nearby_closed_lane": "H28",
+  "warehouse_limits": {
+    "bulk_width_cm": [
+      99,
+      102
+    ],
+    "last_verified_tare_kg": {
+      "bag-A7": [
+        28.2,
+        30.7
+      ],
+      "bag-N1": [
+        19.5,
+        20.1
+      ]
+    }
+  }
+}
