@@ -19,6 +19,11 @@
       0.12,
       0.19
     ],
+    "foreign_kg": [
+      0.04,
+      0.15
+    ],
+    "site_witness": "common-screen-cassette-9",
     "public_mode": "only_one_receiving_hopper_can_physically_dock"
   },
   "dark": {

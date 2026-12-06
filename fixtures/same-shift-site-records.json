@@ -137,7 +137,37 @@
     "source_kg": [
       9,
       10
-    ]
+    ],
+    "mass_rack_width_cm": [
+      94,
+      97
+    ],
+    "main_true_alternative": {
+      "slot": "right-C2",
+      "width_cm": [
+        105,
+        108
+      ],
+      "actual_capacity_kg": [
+        12,
+        15
+      ],
+      "actual_receive_at": 14630,
+      "next_actor_furnace": "main-fuser-D1"
+    },
+    "lab_true_alternative": {
+      "slot": "lab-C9",
+      "width_cm": [
+        101,
+        104
+      ],
+      "actual_capacity_kg": [
+        10,
+        12
+      ],
+      "actual_receive_at": 14652,
+      "next_actor_furnace": "trial-fuser-T3"
+    }
   },
   "base_was_weighed_before_mixing": {
     "dark": {
