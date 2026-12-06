@@ -1,0 +1,110 @@
+{
+  "run": "return-shift-17",
+  "initial_return": {
+    "container": "bag-R128",
+    "gross_kg": [
+      26.8,
+      27.4
+    ],
+    "tare_kg": [
+      1.9,
+      2.1
+    ],
+    "confirmed_deduct_previous_kg": [
+      0.1,
+      0.2
+    ]
+  },
+  "installed_identity": {
+    "bin": "B12",
+    "boot": 19,
+    "valve": "pickup-N7",
+    "diverter_serial": "FQ4",
+    "foreign_ratio_limit": 0.026
+  },
+  "moisture_formula": "水重量除以湿总重。污杂滞留的上界来自实际清洗/残料；湿基含水不影响球粒追溯身份。",
+  "route_under_valve": [
+    {
+      "from": "same hopper",
+      "to": "B12",
+      "at_ms": [
+        22510,
+        22518
+      ],
+      "actual_contact": true
+    },
+    {
+      "from": "same hopper",
+      "to": "B18",
+      "at_ms": [
+        22584,
+        22591
+      ],
+      "actual_contact": true
+    },
+    {
+      "from": "same hopper",
+      "to": "B12",
+      "at_ms": [
+        22584,
+        22591
+      ],
+      "reported_only": true
+    }
+  ],
+  "internal_quantity_fact": {
+    "stable_start_payload_kg": [
+      24.5,
+      25.2
+    ],
+    "closed_residue_kg": [
+      0.4,
+      0.7
+    ],
+    "end_payload_kg": [
+      2.6,
+      2.9
+    ],
+    "previous_base_kg": [
+      1.5,
+      1.7
+    ],
+    "source_humidity_pct": [
+      0.12,
+      0.22
+    ]
+  },
+  "mesh_cleaning": {
+    "added_water_l": [
+      0.35,
+      0.44
+    ],
+    "dry_test_receipt_at_ms": 22720,
+    "physically_in_b12_kg": [
+      0.08,
+      0.17
+    ],
+    "validated_only_for": "B12"
+  },
+  "local_furnace_take": {
+    "actual_plate": "PL84",
+    "mix": "pL-trial-08",
+    "at_ms": 22880,
+    "used_kg": [
+      6.1,
+      6.3
+    ],
+    "took_from": "B12",
+    "batch_kept": "dark-13-q"
+  },
+  "second_roster": {
+    "actual_arrival": "bag-X719",
+    "kg": [
+      11.2,
+      11.6
+    ],
+    "near": "B18",
+    "required_max_humidity_pct": 0.49,
+    "use_after_one_slot_freed": true
+  }
+}
